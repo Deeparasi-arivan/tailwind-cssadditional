@@ -1,0 +1,11 @@
+ *{
+    margin: 10;
+    padding:10;
+    box-sizing: border-box;
+ }
+ img{
+    border:5px solid #2c8cfa;
+    border-radius: 10px;
+    width: 250px;
+    height: 250px;
+ }
